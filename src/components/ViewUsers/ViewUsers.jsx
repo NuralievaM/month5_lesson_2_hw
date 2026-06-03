@@ -184,7 +184,7 @@ const ViewUsers = ({ title }) => {
         },
     ]
 
-    const UserClick = (user) => {
+    const userClick = (user) => {
         return console.log(user)
     }
 
@@ -195,7 +195,7 @@ const ViewUsers = ({ title }) => {
                 {users.map((user) => {
                     return (
 
-                        <div key={user.id} className={`user ${user.isPremium ? "premium" : ""}`} onClick={() => { UserClick(user) }}>
+                        <div key={user.id} className={`user ${user.isPremium ? "premium" : ""}`} onClick={() => { userClick(user) }}>
                             {user.isPremium && (
                                 <span className="premium-badge">Премиум</span>
                             )}
